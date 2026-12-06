@@ -1,0 +1,41 @@
+{
+  "mainnet": {
+    "stellar-pubnet": {
+      "contractId": "CALI2BYU2JE6WVRUFYTS6MSBNEHGJ35P4AVCZYF3B6QOE3QKOB2PLE6M",
+      "assetType": "Stellar",
+      "exampleAsset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA"
+    },
+    "external": {
+      "contractId": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+      "assetType": "Other",
+      "exampleAsset": "BTC"
+    },
+    "forex": {
+      "contractId": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+      "assetType": "Other",
+      "exampleAsset": "GBP"
+    }
+  },
+  "testnet": {
+    "stellar-testnet": {
+      "contractId": "CA2NWEPNC6BD5KELGJDVWWTXUE7ASDKTNQNL6DN3TGBVWFEWSVVGMUAF",
+      "assetType": "Stellar",
+      "exampleAsset": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC"
+    },
+    "stellar-pubnet": {
+      "contractId": "CAVLP5DH2GJPZMVO7IJY4CVOD5MWEFTJFVPD2YY2FQXOQHRGHK4D6HLP",
+      "assetType": "Stellar",
+      "exampleAsset": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK"
+    },
+    "external": {
+      "contractId": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+      "assetType": "Other",
+      "exampleAsset": "BTC"
+    },
+    "forex": {
+      "contractId": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+      "assetType": "Other",
+      "exampleAsset": "GBP"
+    }
+  }
+}

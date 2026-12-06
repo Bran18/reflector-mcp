@@ -1,0 +1,29 @@
+{
+  "name": "@bran18/reflector-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server for developers integrating Reflector oracles on Stellar",
+  "type": "module",
+  "bin": {
+    "reflector-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "smoke:live": "node scripts/smoke-live.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bran18/reflector-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@reflector/contract-client": "2.2.0",
+    "@stellar/stellar-sdk": "17.5.0",
+    "zod": "4.6.7"
+  }
+}
